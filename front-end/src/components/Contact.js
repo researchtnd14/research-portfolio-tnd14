@@ -29,7 +29,7 @@ function Contact() {
       <footer className="footer">
         <div className="container">
           <div className="footer__inner">
-            <span>© 2024 Thanh Nguyen (Drake) Do</span>
+            <span>© 2026 Thanh Nguyen (Drake) Do</span>
             <span>Research Portfolio &nbsp;·&nbsp; Built with React</span>
           </div>
         </div>
