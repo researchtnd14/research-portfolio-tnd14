@@ -1,0 +1,9 @@
+{
+  "short_name": "Research Portfolio",
+  "name": "Thaovy Nguyen Research Portfolio",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2D1810",
+  "background_color": "#FAF4E8"
+}
