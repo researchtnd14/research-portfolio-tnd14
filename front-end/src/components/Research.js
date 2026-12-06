@@ -4,7 +4,7 @@ const experiences = [
     role: 'Independent Researcher',
     pi: 'Dr. Huayue Gu',
     institution: 'Kennesaw State University',
-    duration: '4 months · 2024',
+    duration: '4 months · 2026',
     topic: 'Quantum Satellite Network',
     description:
       'Investigated the theoretical foundations and design principles of quantum satellite ' +
