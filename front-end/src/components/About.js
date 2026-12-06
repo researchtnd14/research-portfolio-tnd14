@@ -38,8 +38,9 @@ function About() {
             <p className="about__bio">
               I've had the opportunity to explore quantum satellite networking as an independent
               researcher, and I continue to build AI tools aimed at making research more
-              accessible and efficient. I'm now pursuing a PhD program where I can deepen this
-              work at the intersection of quantum systems and intelligent computing.
+              accessible and efficient. I am now actively applying for PhD programs, eager to
+              join a research community where I can pursue these questions with greater depth,
+              rigor, and collaboration, and ultimately contribute meaningful work to the field.
             </p>
 
             <p className="about__interests-label">Research Interests</p>
@@ -52,8 +53,8 @@ function About() {
             <div className="about__links">
               <a href="mailto:thanhnguyen15tcu@gmail.com" className="about__link">Email</a>
               <a href="https://docs.google.com/document/d/1DXIdpZuMdU5DLNBj4DlTB48iqVlbkL_L0kLxEoPZ3tA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="about__link">CV / Résumé</a>
-              <a href="https://github.com/richardcodes25" target="_blank" rel="noopener noreferrer" className="about__link">GitHub (Research)</a>
-              <a href="https://github.com/researchtnd14" target="_blank" rel="noopener noreferrer" className="about__link">GitHub (SWE)</a>
+              <a href="https://github.com/researchtnd14" target="_blank" rel="noopener noreferrer" className="about__link">GitHub (Research)</a>
+              <a href="https://github.com/richardcodes25" target="_blank" rel="noopener noreferrer" className="about__link">GitHub (SWE)</a>
               <a href="https://www.linkedin.com/in/richarddo25/" target="_blank" rel="noopener noreferrer" className="about__link">LinkedIn</a>
             </div>
           </div>

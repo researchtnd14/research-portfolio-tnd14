@@ -6,10 +6,10 @@ const projects = [
     description:
       'An AI-powered tool designed to help researchers engage more deeply with academic ' +
       'literature. The tool assists with extracting key insights, tracking concepts across ' +
-      'multiple papers, and building a connected understanding of a research field — turning ' +
+      'multiple papers, and building a connected understanding of a research field, turning ' +
       'dense PDFs into navigable knowledge. [Implementation details to be expanded.]',
     tags: ['AI', 'NLP', 'LLM', 'Research Tool', 'Python'],
-    github: '#',
+    github: null,
     demo: null,
   },
   {
@@ -22,8 +22,8 @@ const projects = [
       'applied machine learning through collaborative and content-based filtering to surface ' +
       'meaningful, tailored recommendations. [Technical stack and results to be expanded.]',
     tags: ['Machine Learning', 'Recommender Systems', 'Python', 'Collaborative Filtering'],
-    github: '#',
-    demo: '#',
+    github: null,
+    demo: 'https://cinematch-nine-silk.vercel.app/',
   },
 ];
 
@@ -61,10 +61,10 @@ function Projects() {
                 </div>
                 <div className="project-links">
                   {p.github && (
-                    <a href={p.github} className="research-card__link">GitHub</a>
+                    <a href={p.github} target="_blank" rel="noopener noreferrer" className="research-card__link">GitHub</a>
                   )}
                   {p.demo && (
-                    <a href={p.demo} className="research-card__link">Demo →</a>
+                    <a href={p.demo} target="_blank" rel="noopener noreferrer" className="research-card__link">Demo →</a>
                   )}
                 </div>
               </div>

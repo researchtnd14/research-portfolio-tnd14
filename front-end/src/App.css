@@ -1,5 +1,5 @@
 /* ============================================================
-   THAOVY NGUYEN — RESEARCH PORTFOLIO (AUTUMN THEME)
+   THAOVY NGUYEN - RESEARCH PORTFOLIO (AUTUMN THEME)
    ============================================================
 
    1. Layout Utilities
@@ -714,6 +714,93 @@
   background:
     radial-gradient(ellipse at 100% 50%, rgba(200, 150, 58, 0.03) 0%, transparent 50%),
     var(--parchment);
+}
+
+/* Placeholder — shown until real publications are listed */
+.pubs-placeholder {
+  border: 1px solid var(--parchment-dark);
+  padding: 60px 40px;
+  text-align: center;
+  position: relative;
+  background: var(--parchment-light);
+}
+
+.pubs-placeholder::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border-top: 2px solid var(--amber);
+  border-left: 2px solid var(--amber);
+  opacity: 0.6;
+}
+
+.pubs-placeholder::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  border-bottom: 2px solid var(--amber);
+  border-right: 2px solid var(--amber);
+  opacity: 0.6;
+}
+
+.pubs-placeholder__inner {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.pubs-placeholder__icon {
+  font-size: 2rem;
+  color: var(--amber);
+  opacity: 0.6;
+}
+
+.pubs-placeholder__heading {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--mahogany);
+}
+
+.pubs-placeholder__text {
+  font-size: 0.95rem;
+  color: var(--bark);
+  line-height: 1.75;
+  font-style: italic;
+}
+
+.pubs-placeholder__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.pubs-placeholder__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--moss);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.4; transform: scale(0.75); }
 }
 
 .pubs__list {
