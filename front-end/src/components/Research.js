@@ -11,7 +11,7 @@ const experiences = [
       'communication networks. Explored quantum key distribution (QKD) protocols adapted for ' +
       'satellite-to-ground links, global quantum internet topology, and the challenges of ' +
       'maintaining quantum entanglement across atmospheric channels. ' +
-      '[Research outcomes and specific contributions — to be expanded.]',
+      '[Research outcomes and specific contributions to be expanded.]',
     tags: [
       'Quantum Computing',
       'Satellite Networks',

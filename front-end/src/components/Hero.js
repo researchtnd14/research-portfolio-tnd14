@@ -8,7 +8,7 @@ function Hero() {
           Computer Science &nbsp;·&nbsp; AI &amp; Quantum Computing
         </p>
         <p className="hero__tagline">
-          "Drawn to the quantum frontier of computing —<br />
+          "Drawn to the quantum frontier of computing,<br />
           and the question of how intelligence can reshape the way we learn."
         </p>
         <div className="hero__affiliation">

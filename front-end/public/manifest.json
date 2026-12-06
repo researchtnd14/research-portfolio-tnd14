@@ -1,7 +1,13 @@
 {
   "short_name": "Research Portfolio",
   "name": "Thaovy Nguyen Research Portfolio",
-  "icons": [],
+  "icons": [
+    {
+      "src": "research-icon-vintage.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
   "start_url": ".",
   "display": "standalone",
   "theme_color": "#2D1810",
